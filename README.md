@@ -1,4 +1,4 @@
-# AH-PARCIAL2
+# GESTIÓN DE PELÍCULAS Y SERIES VISTAS
 
 Este repositorio contiene el proyecto desarrollado para el segundo parcial de **Aplicaciones Híbridas**. Es una aplicación web completa con frontend en React y backend en Node.js/Express, que permite gestionar películas, series y usuarios con autenticación y roles.
 
